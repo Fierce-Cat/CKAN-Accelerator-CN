@@ -1,0 +1,48 @@
+{
+    "abstract": "Spiritual successor to OCISLY, allows you to stream your HullCam cameras on a local webpage!",
+    "author": "RELMYMathieu",
+    "depends": [
+        {
+            "name": "HullcamVDSContinued"
+        }
+    ],
+    "download": [
+        "https://github.com/RELMYMathieu/JustReadTheInstructions/releases/download/v3.4.1/JustReadTheInstructions-v3.4.1.zip",
+        "https://spacedock.info/mod/4212/Just%20Read%20The%20Instructions/download/v3.4.1"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "E4650C756BC312CDCA8A0CD992D0FDDC5575BDAB",
+        "sha256": "7F30E41CA261644AFC0088B41B2821E2106ACBEEB6794805E93F160DD5BAE5C8"
+    },
+    "download_size": 648605,
+    "identifier": "JustReadTheInstructions",
+    "install": [
+        {
+            "filter_regexp": "\\.pdb$",
+            "find": "JustReadTheInstructions",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 1564537,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "Just Read The Instructions",
+    "release_date": "2026-11-28T10:34:46.393594Z",
+    "resources": {
+        "bugtracker": "https://github.com/RELMYMathieu/JustReadTheInstructions/issues",
+        "homepage": "https://relmymathieu.github.io/JustReadTheInstructions/",
+        "remote-avc": "https://raw.githubusercontent.com/RELMYMathieu/JustReadTheInstructions/main/GameData/JustReadTheInstructions/JustReadTheInstructions.version",
+        "repository": "https://github.com/RELMYMathieu/JustReadTheInstructions",
+        "spacedock": "https://spacedock.info/mod/4212/Just%20Read%20The%20Instructions",
+        "x_screenshot": "https://spacedock.info/content/RELMYMathieu_182273/Just_Read_The_Instructions/Just_Read_The_Instructions-1776525384.png"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "config",
+        "plugin"
+    ],
+    "version": "v3.4.1",
+    "x_generated_by": "netkan"
+}

@@ -1,0 +1,42 @@
+{
+    "abstract": "Modify KSP configs without conflict [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": [
+        "ialdabaoth",
+        "Sarbian",
+        "Blowfish"
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/sarbian/ModuleManager/releases/download/v4.3.0/ModuleManager-4.3.0.zip?auth_key=1796057878-a672d1eabf984d199f160a2c25ccebc9-0-2b4672c8124d28037e2ac16e9b990d90&size=66902&expireAt=1796057878",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "F8E59FC43743B415F321DC378658E8853EFE8181",
+        "sha256": "C77188831A749C583D23243754782FC68F8CE80366F3F3008BD33AC5921607AF"
+    },
+    "download_size": 66902,
+    "identifier": "ModuleManager",
+    "install": [
+        {
+            "find_matches_files": true,
+            "find_regexp": "ModuleManager.*\\.dll$",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 148480,
+    "ksp_version_max": "1.12",
+    "ksp_version_min": "1.8",
+    "license": "CC-BY-SA",
+    "name": "Module Manager [PRO-KCMIRROR]",
+    "release_date": "2026-11-27T12:36:44Z",
+    "resources": {
+        "bugtracker": "https://github.com/sarbian/ModuleManager/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/50533-*",
+        "manual": "https://github.com/sarbian/ModuleManager/wiki/Module-Manager-Syntax",
+        "repository": "https://github.com/sarbian/ModuleManager"
+    },
+    "spec_version": "v1.16",
+    "tags": [
+        "plugin",
+        "library"
+    ],
+    "version": "4.3.0",
+    "x_generated_by": "netkan"
+}
