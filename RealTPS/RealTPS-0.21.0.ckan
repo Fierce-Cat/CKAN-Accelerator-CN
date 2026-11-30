@@ -1,0 +1,65 @@
+{
+    "abstract": "Completely reworks how heat shields work, aiming at greater realism. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Edinilson",
+    "conflicts": [
+        {
+            "name": "DeadlyReentry"
+        }
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Edinilson1/RealTPS/releases/download/0.21.0/RealTPS-0.21.0.zip?auth_key=1796146612-6240109391df412fbd04a47d78b37768-0-0f616dfd509d3b04b21324c76d3a592a&size=17515508&expireAt=1796146612",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "039B3D2560E5ACB3BB5C742DEE54CFD743661D88",
+        "sha256": "FEBC7A5687A62AEA2B6D734FD1001B4B1B559350FB20476D7EB2AE71E43AFD6F"
+    },
+    "download_size": 17515508,
+    "identifier": "RealTPS",
+    "install_size": 34045977,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "localizations": [
+        "en-us",
+        "pt-br"
+    ],
+    "name": "RealTPS [PRO-KCMIRROR]",
+    "release_date": "2026-11-29T20:36:41Z",
+    "resources": {
+        "bugtracker": "https://github.com/Edinilson1/RealTPS/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232155-112x-realtps-real-thermal-protection-systems",
+        "manual": "https://github.com/Edinilson1/RealTPS/blob/master/docs/wiki/Home.md",
+        "repository": "https://github.com/Edinilson1/RealTPS"
+    },
+    "spec_version": "v1.2",
+    "suggests": [
+        {
+            "name": "Firefly"
+        }
+    ],
+    "supports": [
+        {
+            "name": "CommunityTechTree"
+        },
+        {
+            "name": "OuterPlanetsMod"
+        },
+        {
+            "name": "RealSolarSystem"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "physics",
+        "config"
+    ],
+    "version": "0.21.0",
+    "x_generated_by": "netkan"
+}

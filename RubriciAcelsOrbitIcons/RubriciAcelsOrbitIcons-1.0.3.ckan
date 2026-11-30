@@ -1,0 +1,53 @@
+{
+    "abstract": "A Tracking Station icon set",
+    "author": "RubriciAcel",
+    "conflicts": [
+        {
+            "name": "OrbitIconsPack"
+        }
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4866/RubriciAcel's%20Orbit%20Icons/download/1.0.3",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "AEFBD94EEBA7A9DD1A13A1DEC11AA7A984133AB9",
+        "sha256": "78FEAEC0C94F3FE8775D63872FA2856C678E875BC807B56B17D098877998ECB0"
+    },
+    "download_size": 627316,
+    "identifier": "RubriciAcelsOrbitIcons",
+    "install": [
+        {
+            "find": "AcelOrbitIcons",
+            "install_to": "GameData"
+        },
+        {
+            "find": "OrbitIconsPack",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 658153,
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "name": "RubriciAcel's Orbit Icons",
+    "release_date": "2026-11-29T11:52:05.709134Z",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232172-*/",
+        "spacedock": "https://spacedock.info/mod/4866/RubriciAcel's%20Orbit%20Icons",
+        "x_screenshot": "https://spacedock.info/content/RubriciAcel_190857/RubriciAcels_Orbit_Icons/RubriciAcels_Orbit_Icons-1795205044.png"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "version": "1.0.3",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}

@@ -1,0 +1,68 @@
+{
+    "abstract": "Red hypergiant star system [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Fir-tree",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        },
+        {
+            "name": "ScaledDecorator"
+        },
+        {
+            "name": "CosmicFrontiers-Core"
+        },
+        {
+            "name": "VertexMitchellNetravaliHeightMap"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Fir-tree-s/Cosmic-Frontiers/releases/download/1.1/_Gigantia.zip?auth_key=1796146609-faf70166fb7c44ee9c9a088b5e071eed-0-1e0523fa6b94731b1665acd209de9124&size=206335453&expireAt=1796146609",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "FE27B760C58845701AC105A6BC669C9BA03C2389",
+        "sha256": "F4C07DA2822CEAA75D715FE1579C4AC4F03BEE2CB2995E9F2C8B5D937CFA998A"
+    },
+    "download_size": 206335453,
+    "identifier": "CosmicFrontiers-Gigantia",
+    "install": [
+        {
+            "find": "GigantiaSystem",
+            "install_to": "GameData/Cosmic_Frontiers"
+        }
+    ],
+    "install_size": 720463942,
+    "license": "restricted",
+    "name": "Cosmic Frontiers - Gigantia [PRO-KCMIRROR]",
+    "release_date": "2026-11-19T19:02:01Z",
+    "resources": {
+        "bugtracker": "https://github.com/Fir-tree-s/Cosmic-Frontiers/issues",
+        "repository": "https://github.com/Fir-tree-s/Cosmic-Frontiers"
+    },
+    "spec_version": "v1.4",
+    "suggests": [
+        {
+            "name": "Singularity"
+        },
+        {
+            "name": "KopernicusExpansion"
+        },
+        {
+            "name": "ParallaxContinued"
+        },
+        {
+            "name": "Scatterer"
+        },
+        {
+            "name": "EnvironmentalVisualEnhancements"
+        }
+    ],
+    "tags": [
+        "config",
+        "planet-pack",
+        "library"
+    ],
+    "version": "1.1",
+    "x_generated_by": "netkan"
+}
