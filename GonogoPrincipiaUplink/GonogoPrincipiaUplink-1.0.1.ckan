@@ -1,0 +1,40 @@
+{
+    "abstract": "Gonogo integration for Principia. Principia is not on CKAN, so install it yourself from its own releases. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "jpeps",
+    "depends": [
+        {
+            "name": "Harmony2"
+        },
+        {
+            "min_version": "1.0.0",
+            "name": "Gonogo"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/ksp-gonogo/gonogo-uplinks/releases/download/principia-v1.0.1/GonogoPrincipiaUplink.zip?auth_key=1796261590-153a64600d274fc080429539d39e2916-0-c94f934699c9bf558a78826428e4a706&size=150198&expireAt=1796261590",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "27D10031C1573533B4C16763BF2EAE21D0836826",
+        "sha256": "B56BCA4E3985685E21AB5FE2CE890C5A9933F134026C81D24FB9B24D993DFAE1"
+    },
+    "download_size": 150198,
+    "identifier": "GonogoPrincipiaUplink",
+    "install_size": 399671,
+    "ksp_version": "1.12",
+    "license": "MIT",
+    "name": "Gonogo Principia Uplink [PRO-KCMIRROR]",
+    "release_date": "2026-11-16T01:55:32Z",
+    "resources": {
+        "bugtracker": "https://github.com/ksp-gonogo/gonogo-uplinks/issues",
+        "homepage": "https://ksp-gonogo.github.io/",
+        "manual": "https://github.com/ksp-gonogo/gonogo-uplinks/blob/main/uplinks/principia/README.md",
+        "repository": "https://github.com/ksp-gonogo/gonogo-uplinks"
+    },
+    "spec_version": 1,
+    "tags": [
+        "plugin",
+        "information",
+        "control"
+    ],
+    "version": "1.0.1",
+    "x_generated_by": "netkan"
+}

@@ -1,0 +1,78 @@
+{
+    "abstract": "Get rich telemetry from the API, or use the mission control app that supports multiplayer-focused station screens. Supports real light delay. Expansive mod support provided through the Uplink framework. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "jpeps",
+    "depends": [
+        {
+            "name": "Harmony2"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/ksp-gonogo/gonogo/releases/download/v1.0.0/Gonogo-v1.0.0.zip?auth_key=1796261595-1ca9097b87c040f2b493c1f66bc1eadd-0-95f80ea0ee58162221b214ea17a7824e&size=1076895&expireAt=1796261595",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "9B6E0A05DE2BB03AB88E9A1F80E8DA9C061FC387",
+        "sha256": "6F16765DA509B46068768EE10EDB0CEEAF916F0B25EC28AFF44E9A6EDA4154DF"
+    },
+    "download_size": 1076895,
+    "identifier": "Gonogo",
+    "install_size": 2723270,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "Gonogo [PRO-KCMIRROR]",
+    "release_date": "2026-11-15T22:07:51Z",
+    "resources": {
+        "bugtracker": "https://github.com/ksp-gonogo/gonogo/issues",
+        "homepage": "https://ksp-gonogo.github.io/",
+        "manual": "https://github.com/ksp-gonogo/gonogo/blob/main/docs/KSP-SETUP.md",
+        "repository": "https://github.com/ksp-gonogo/gonogo"
+    },
+    "spec_version": 1,
+    "suggests": [
+        {
+            "name": "GonogoActionGroupsExtendedUplink"
+        },
+        {
+            "name": "GonogoContractConfiguratorUplink"
+        },
+        {
+            "name": "GonogoFerramAerospaceResearchUplink"
+        },
+        {
+            "name": "GonogoKerbalismUplink"
+        },
+        {
+            "name": "GonogoKerbcastUplink"
+        },
+        {
+            "name": "GonogoKosUplink"
+        },
+        {
+            "name": "GonogoMechJebUplink"
+        },
+        {
+            "name": "GonogoPrincipiaUplink"
+        },
+        {
+            "name": "GonogoRealAntennasUplink"
+        },
+        {
+            "name": "GonogoRealFuelsUplink"
+        },
+        {
+            "name": "GonogoRp1Uplink"
+        },
+        {
+            "name": "GonogoScansatUplink"
+        },
+        {
+            "name": "GonogoTestFlightUplink"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "information",
+        "control"
+    ],
+    "version": "1.0.0",
+    "x_generated_by": "netkan"
+}

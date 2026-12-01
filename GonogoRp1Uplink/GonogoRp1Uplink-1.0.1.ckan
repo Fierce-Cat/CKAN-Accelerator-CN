@@ -1,0 +1,67 @@
+{
+    "abstract": "Gonogo integration for RP-1. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "jpeps",
+    "depends": [
+        {
+            "min_version": "v4.7.0.0",
+            "name": "RP-1"
+        },
+        {
+            "name": "GonogoContractConfiguratorUplink"
+        },
+        {
+            "name": "GonogoFerramAerospaceResearchUplink"
+        },
+        {
+            "name": "GonogoKerbalismUplink"
+        },
+        {
+            "name": "GonogoRealFuelsUplink"
+        },
+        {
+            "min_version": "1.0.0",
+            "name": "Gonogo"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/ksp-gonogo/gonogo-uplinks/releases/download/rp1-v1.0.1/GonogoRp1Uplink.zip?auth_key=1796261594-80939cb9e78147b29215e54cc816bb06-0-86ab796aa83dfbbbe02048f6debf6ce3&size=181838&expireAt=1796261594",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "53377BAA8D771F924D5D2B0B68D709669732608F",
+        "sha256": "CDF527C00D017B92A55352AB63C8D45E4E4D79C8D2F252C344DA0145ABB7ECEC"
+    },
+    "download_size": 181838,
+    "identifier": "GonogoRp1Uplink",
+    "install_size": 486517,
+    "ksp_version": "1.12",
+    "license": "MIT",
+    "name": "Gonogo RP-1 Uplink [PRO-KCMIRROR]",
+    "recommends": [
+        {
+            "name": "GonogoKosUplink"
+        },
+        {
+            "name": "GonogoMechJebUplink"
+        },
+        {
+            "name": "GonogoRealAntennasUplink"
+        },
+        {
+            "name": "GonogoTestFlightUplink"
+        }
+    ],
+    "release_date": "2026-11-16T01:59:01Z",
+    "resources": {
+        "bugtracker": "https://github.com/ksp-gonogo/gonogo-uplinks/issues",
+        "homepage": "https://ksp-gonogo.github.io/",
+        "manual": "https://github.com/ksp-gonogo/gonogo-uplinks/blob/main/uplinks/rp1/README.md",
+        "repository": "https://github.com/ksp-gonogo/gonogo-uplinks"
+    },
+    "spec_version": 1,
+    "tags": [
+        "plugin",
+        "information",
+        "control"
+    ],
+    "version": "1.0.1",
+    "x_generated_by": "netkan"
+}

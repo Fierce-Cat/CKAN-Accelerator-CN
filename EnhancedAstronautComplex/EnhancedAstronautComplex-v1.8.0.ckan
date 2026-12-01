@@ -1,12 +1,17 @@
 {
-    "abstract": "Career and crew management for the KSP Astronaut Complex. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "abstract": "Career and crew management enhancements for the Kerbal Space Program Astronaut Complex. [All download links for this mod have been accelerated by KERBCAT.COM]",
     "author": "ItchyBrother",
+    "conflicts": [
+        {
+            "name": "EnhancedAstronautComplexContractConfig"
+        }
+    ],
     "depends": [
         {
             "name": "Harmony2"
         }
     ],
-    "download": "https://hk-github.mirror.kerbcat.cn/github/ItchyBrother/EAC/releases/download/v1.8.0/EACv1.8.0.zip?auth_key=1796146609-10cc9ccce6b44f0784353f3a3f8d7b43-0-1409541880033a91374373026aeb8608&size=4003791&expireAt=1796146609",
+    "download": "https://hk-github.mirror.kerbcat.cn/github/ItchyBrother/EAC/releases/download/v1.8.0/EACv1.8.0.zip?auth_key=1796261593-09e341e99bab481a86d5b43c145053cf-0-2345a307209607f878a1867e43f570fa&size=4003791&expireAt=1796261593",
     "download_content_type": "application/zip",
     "download_hash": {
         "sha1": "0FA401AF61D8BA1D4F37743DDA6F9663A42C9863",
@@ -25,6 +30,9 @@
     "ksp_version_min": "1.12.0",
     "license": "CC-BY-NC-ND-4.0",
     "name": "Enhanced Astronaut Complex [PRO-KCMIRROR]",
+    "provides": [
+        "EnhancedAstronautComplexContractConfig"
+    ],
     "release_date": "2026-11-28T20:00:14Z",
     "resources": {
         "bugtracker": "https://github.com/ItchyBrother/EAC/issues",
@@ -35,7 +43,7 @@
     "spec_version": "v1.4",
     "suggests": [
         {
-            "name": "EnhancedAstronautComplexContractConfig"
+            "name": "ContractConfigurator"
         }
     ],
     "supports": [

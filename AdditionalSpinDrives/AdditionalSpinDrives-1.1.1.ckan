@@ -1,0 +1,53 @@
+{
+    "abstract": "A set of parts for the PHM Spin Drive mod",
+    "author": "RubriciAcel",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Waterfall"
+        },
+        {
+            "name": "SpinDrive"
+        },
+        {
+            "name": "FarFutureTechnologies"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4720/Additional%20Spin%20Drives/download/1.1.1",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "E1AA47EAC11F2538BD24B397F521F2B3CC393A3D",
+        "sha256": "8024D42DF2B078AEA2C865C4B9DB8D18DA466E0CC6793B9FBED4C7F195A0A7FB"
+    },
+    "download_size": 2285993,
+    "identifier": "AdditionalSpinDrives",
+    "install": [
+        {
+            "find": "AdditionalSpinDrives",
+            "install_to": "GameData/AcelAerospatiale"
+        }
+    ],
+    "install_size": 18055704,
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "localizations": [
+        "en-us"
+    ],
+    "name": "Additional Spin Drives",
+    "release_date": "2026-10-29T10:41:58.840436Z",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/231972-*/",
+        "spacedock": "https://spacedock.info/mod/4720/Additional%20Spin%20Drives",
+        "x_screenshot": "https://spacedock.info/content/RubriciAcel_190857/Additional_Spin_Drives/Additional_Spin_Drives-1792435767.png"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "graphics",
+        "parts"
+    ],
+    "version": "1.1.1",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}

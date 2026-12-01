@@ -1,0 +1,64 @@
+{
+    "abstract": "The booster catch tower of KRPC.Bridge, complete: its parts, its craft and its kRPC services (conn.tower, conn.tower_site). [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "romsti",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "min_version": "v0.7.0",
+            "name": "kRPC"
+        },
+        {
+            "min_version": "2.1.0",
+            "name": "KRPC-Bridge"
+        },
+        {
+            "name": "ModularLaunchPads"
+        },
+        {
+            "name": "HullcamVDSContinued"
+        },
+        {
+            "name": "MakingHistory-DLC"
+        },
+        {
+            "name": "BreakingGround-DLC"
+        }
+    ],
+    "description": "Everything of the booster catch tower, in one optional package: TowerCatch.cfg, a ModuleManager patch that makes TG.* copies of parts of Modular Launch Pads, HullCamera VDS and the two Kerbal Space Program expansions; the craft 'Tour Catch v5' that tower_spawn_v1 puts on the ground; and the plugin KRPC.Bridge.Tower.dll, which declares the kRPC services that place, read and test the tower. It needs KRPC.Bridge (its Core loads first) and kRPC, and adds nothing to the game when it is not installed. REQUIRES TWO PAID EXPANSIONS: Breaking Ground (the hinges of the arms) and Making History (the tubes around the hinges). CKAN can only check that they are installed, not install them; without either of them KSP cannot load the tower, and a tower already in a save is removed by the game at load. Nothing of the mods or of the game is redistributed: the patch only names the parts installed on your machine. Do not keep a second copy of the patch, or of KRPC.Bridge.Tower.dll, in GameData/KRPC.Bridge: a copy left there by KRPC.Bridge 2.0.0 makes every part twice, and the duplicate kRPC service takes the whole server down.",
+    "download": "https://hk-github.mirror.kerbcat.cn/github/romsti/krpc_bridge/releases/download/v2.1.0/TowerCatch-1.1.0.zip?auth_key=1796261591-0ddb2bdb0b4e48588381075ac0014b9d-0-ba171b3f9108885b270645358f96ac73&size=92335&expireAt=1796261591",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "554998940C70F2B37181174680E7566E12EB70E5",
+        "sha256": "DA73B9A9B982AD0955B0920FD4F6CAE4886A574C90D4D9904553B4C22EAD1083"
+    },
+    "download_size": 92335,
+    "identifier": "TowerCatch",
+    "install": [
+        {
+            "find": "TowerCatch",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 303386,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "TowerCatch [PRO-KCMIRROR]",
+    "release_date": "2026-10-25T10:20:53Z",
+    "resources": {
+        "bugtracker": "https://github.com/romsti/krpc_bridge/issues",
+        "homepage": "https://romsti.github.io/krpc_bridge/",
+        "remote-avc": "https://raw.githubusercontent.com/romsti/krpc_bridge/main/distribution/TowerCatch/TowerCatch.version",
+        "repository": "https://github.com/romsti/krpc_bridge"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "parts",
+        "config",
+        "plugin"
+    ],
+    "version": "1.1.0",
+    "x_generated_by": "netkan"
+}
