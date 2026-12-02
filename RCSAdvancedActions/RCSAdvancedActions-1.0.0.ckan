@@ -1,12 +1,12 @@
 {
-    "abstract": "Adds RCS attitude control toggle action. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "abstract": "Adds RCS attitude control toggle action [All download links for this mod have been accelerated by KERBCAT.COM]",
     "author": "Sapphia15",
     "depends": [
         {
             "name": "ModuleManager"
         }
     ],
-    "download": "https://hk-github.mirror.kerbcat.cn/github/Sapphia15/RCSAdvancedActions/releases/download/1.0.0/RCSAdvancedActions.zip?auth_key=1796261591-6751d8e67d864219b0f9dc9ecb7465a5-0-1351f46f4c72ba7b3536426c3b95c14f&size=4273&expireAt=1796261591",
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Sapphia15/RCSAdvancedActions/releases/download/1.0.0/RCSAdvancedActions.zip?auth_key=1796369732-90a1c3ab76424760a6ebfec5d3f7b437-0-b3401b0e394e89e117a14eed1b9b87c0&size=4273&expireAt=1796369732",
     "download_content_type": "application/zip",
     "download_hash": {
         "sha1": "1D4B8820C149F226777E1FAD94F5CE3B47E19A36",
@@ -14,12 +14,6 @@
     },
     "download_size": 4273,
     "identifier": "RCSAdvancedActions",
-    "install": [
-        {
-            "find": "RCSAdvancedActions",
-            "install_to": "GameData"
-        }
-    ],
     "install_size": 6180,
     "ksp_version": "1.12",
     "license": "MIT",
@@ -27,11 +21,10 @@
     "release_date": "2026-10-31T04:21:48Z",
     "resources": {
         "bugtracker": "https://github.com/Sapphia15/RCSAdvancedActions/issues",
-        "homepage": "https://github.com/Sapphia15/RCSAdvancedActions",
         "remote-avc": "https://raw.githubusercontent.com/Sapphia15/RCSAdvancedActions/refs/heads/main/GameData/RCSAdvancedActions/RCSAdvancedActions.version",
         "repository": "https://github.com/Sapphia15/RCSAdvancedActions"
     },
-    "spec_version": "v1.4",
+    "spec_version": 1,
     "tags": [
         "plugin",
         "convenience",
