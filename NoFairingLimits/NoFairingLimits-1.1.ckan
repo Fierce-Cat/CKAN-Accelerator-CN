@@ -1,0 +1,39 @@
+{
+    "abstract": "A mod that gets rid of fairing limits [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Casual",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/TheCasualLadHere/NoFairingLimits/releases/download/v1.1/NoFairingLimits.zip?auth_key=1796663657-6e930123327e478dbaeb958167840afe-0-f662c2498bca1fea23260e06a343ff05&size=1065&expireAt=1796663657",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "3845432E6C29A5AB04D289487E7E4D09D90B810A",
+        "sha256": "26BE002CA1F19CB878553CB0B136C14C11B99D513CA256F82BA6290A5FB84D27"
+    },
+    "download_size": 1065,
+    "identifier": "NoFairingLimits",
+    "install": [
+        {
+            "file": "GameData/NoFairingLimits.cfg",
+            "install_to": "GameData/NoFairingLimits"
+        }
+    ],
+    "install_size": 211,
+    "ksp_version_min": "1.12",
+    "license": "MIT",
+    "name": "No Fairing Limits [PRO-KCMIRROR]",
+    "release_date": "2026-07-06T16:41:17Z",
+    "resources": {
+        "bugtracker": "https://github.com/TheCasualLadHere/NoFairingLimits/issues",
+        "homepage": "https://github.com/TheCasualLadHere/NoFairingLimits",
+        "repository": "https://github.com/TheCasualLadHere/NoFairingLimits"
+    },
+    "spec_version": "v1.2",
+    "tags": [
+        "config"
+    ],
+    "version": "1.1",
+    "x_generated_by": "netkan"
+}

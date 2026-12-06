@@ -1,0 +1,63 @@
+{
+    "abstract": "Custom in-game contracts, agency bidding, SpaceX/parachute stage recovery, and career economy for KSP [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Malkuth74",
+    "depends": [
+        {
+            "name": "Harmony2"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "SpaceTuxLibrary"
+        },
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/malkuth1974/MissionController2/releases/download/v3.4.0.8RC2/Missioncontroller-3.4.0.8-RC2.zip?auth_key=1796663659-8fba36e6f99742a1a685130b1efbcb7e-0-0bcb2065c45041eb3211d72b3e5106c0&size=20405748&expireAt=1796663659",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "1FBF088AD6C171B20735C6B9E5E201D4B8C957D6",
+        "sha256": "1B3E31A1AF3A5FD09F0B2C5B208E3D8756267463D7CF40519F3AB1599062A124"
+    },
+    "download_size": 20405748,
+    "identifier": "MissionController2",
+    "install": [
+        {
+            "find": "Missioncontroller",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 44279348,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.10.0",
+    "license": "GPL-3.0",
+    "localizations": [
+        "en-us"
+    ],
+    "name": "Mission Controller 3 [PRO-KCMIRROR]",
+    "release_date": "2026-12-05T19:23:23Z",
+    "resources": {
+        "bugtracker": "https://github.com/malkuth1974/MissionController2/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/40183-*",
+        "manual": "https://github.com/malkuth1974/MissionController2/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/malkuth1974/MissionController2/master/MissionController3.version",
+        "repository": "https://github.com/malkuth1974/MissionController2"
+    },
+    "spec_version": "v1.4",
+    "suggests": [
+        {
+            "name": "KerbalAlarmClock"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "career"
+    ],
+    "version": "2:3.4.0.8RC2",
+    "x_generated_by": "netkan"
+}

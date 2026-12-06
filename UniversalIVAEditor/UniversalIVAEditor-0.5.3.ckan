@@ -1,0 +1,55 @@
+{
+    "abstract": "Add / replace IVA and props in-game and more.",
+    "author": "J0ngsh",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Harmony2"
+        }
+    ],
+    "download": [
+        "https://github.com/jongshh/Universal-IVA-Editor/releases/download/0.5.3/UniversalIVAEditor-0.5.3.zip",
+        "https://spacedock.info/mod/4869/Universal%20IVA%20Editor/download/0.5.3"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "3FA6CE7F246793488F0FC12F1F86703643159D39",
+        "sha256": "ACA12611D02B1C161CAA0A5BB40313C606A222285D8AB14583A82013FABACEE9"
+    },
+    "download_size": 155614,
+    "identifier": "UniversalIVAEditor",
+    "install_size": 686353,
+    "ksp_version_max": "1.12.5",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "Universal IVA Editor",
+    "release_date": "2026-11-21T06:05:25.769672Z",
+    "resources": {
+        "bugtracker": "https://github.com/jongshh/Universal-IVA-Editor/issues",
+        "repository": "https://github.com/jongshh/Universal-IVA-Editor",
+        "spacedock": "https://spacedock.info/mod/4869/Universal%20IVA%20Editor",
+        "x_screenshot": "https://spacedock.info/content/J0ngsh_168122/Universal_IVA_Editor/Universal_IVA_Editor-1795241139.png"
+    },
+    "spec_version": "v1.34",
+    "suggests": [
+        {
+            "name": "FreeIva"
+        },
+        {
+            "name": "Reviva"
+        },
+        {
+            "name": "RasterPropMonitor"
+        }
+    ],
+    "tags": [
+        "config",
+        "first-person",
+        "plugin"
+    ],
+    "version": "0.5.3",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}

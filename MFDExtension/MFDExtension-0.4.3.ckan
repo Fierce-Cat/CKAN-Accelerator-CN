@@ -1,0 +1,71 @@
+{
+    "abstract": "Additive pages for the MAS BasicMFD: a shared bay for other avionics mods, plus crew alerting, electrical and thermal pages [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Rjoande",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "AvionicsSystems"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Rjoande/MFD-Extension/releases/download/v0.4.3/MFDExtension_v0.4.3.zip?auth_key=1796663658-845a95dafe144003a393433f32469a19-0-1956f046291add29d760afc5d502445f&size=119238&expireAt=1796663658",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "88E95835827393B859A141EFA51516F34415B69B",
+        "sha256": "8A54D74AB286B953D2B077553227809253D79F7A54EB0CDD5E1758AE38DF8C2C"
+    },
+    "download_size": 119238,
+    "identifier": "MFDExtension",
+    "install_size": 234055,
+    "ksp_version_max": "1.12.5",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "MFD Extension [PRO-KCMIRROR]",
+    "release_date": "2026-12-02T22:56:43Z",
+    "resources": {
+        "bugtracker": "https://github.com/Rjoande/MFD-Extension/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/231711-112x-mfd-extension-a-shared-module-bay-for-mas-screens/",
+        "remote-avc": "https://raw.githubusercontent.com/Rjoande/MFD-Extension/main/GameData/MFDExtension/MFDExtension.version",
+        "repository": "https://github.com/Rjoande/MFD-Extension"
+    },
+    "spec_version": 1,
+    "suggests": [
+        {
+            "name": "FerramAerospaceResearchContinued"
+        },
+        {
+            "name": "RealBattery"
+        },
+        {
+            "name": "KRILL"
+        },
+        {
+            "name": "KRAB"
+        },
+        {
+            "name": "SituationalAwareness"
+        },
+        {
+            "name": "NavUtilitiesUpdated"
+        },
+        {
+            "name": "DangItContinued"
+        },
+        {
+            "name": "SystemHeat"
+        },
+        {
+            "name": "DynamicBatteryStorage"
+        },
+        {
+            "name": "VesselView-UI-RasterPropMonitor"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "information"
+    ],
+    "version": "0.4.3",
+    "x_generated_by": "netkan"
+}
