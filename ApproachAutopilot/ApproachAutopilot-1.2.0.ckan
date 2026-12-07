@@ -1,0 +1,41 @@
+{
+    "abstract": "Approach controller add-on module for KSP AtmosphereAutopilot [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Rjoande",
+    "depends": [
+        {
+            "name": "AtmosphereAutopilot"
+        },
+        {
+            "min_version": "0.8.1",
+            "name": "NavUtilitiesUpdated"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Rjoande/ApproachAutopilot/releases/download/v1.2.0/ApproachAutopilot_v1.2.0.zip?auth_key=1796751554-c4cd5d205e364a92994974cd11c60472-0-11dcdeadd8a741ee4805d9b88329dbad&size=67467&expireAt=1796751554",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "6E784AAC4666D52FCF8AE94FB8FF6DCF83CD6901",
+        "sha256": "700EEEA52C5EB1358A335160F1C9E70BD51440CD11167522E4DB8105B7D5F7E6"
+    },
+    "download_size": 67467,
+    "identifier": "ApproachAutopilot",
+    "install_size": 110748,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "GPL-3.0",
+    "name": "Approach Autopilot [PRO-KCMIRROR]",
+    "release_date": "2026-12-06T21:29:57Z",
+    "resources": {
+        "bugtracker": "https://github.com/Rjoande/ApproachAutopilot/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/231869-1125-approach-autopilot-landing-controller-for-atmosphereautopilot/",
+        "manual": "https://github.com/Rjoande/ApproachAutopilot/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/Rjoande/ApproachAutopilot/main/GameData/ApproachAutopilot/ApproachAutopilot.version",
+        "repository": "https://github.com/Rjoande/ApproachAutopilot"
+    },
+    "spec_version": 1,
+    "tags": [
+        "plugin",
+        "control"
+    ],
+    "version": "1.2.0",
+    "x_generated_by": "netkan"
+}

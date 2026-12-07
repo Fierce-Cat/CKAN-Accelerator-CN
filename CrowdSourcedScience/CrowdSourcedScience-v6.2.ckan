@@ -1,0 +1,46 @@
+{
+    "abstract": "Provides a nearly inexhaustible supply of science reports in Kerbal Space Program [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": [
+        "DuoDex",
+        "Olympic1"
+    ],
+    "depends": [
+        {
+            "min_version": "3.0.0",
+            "name": "ModuleManager"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/DuoDex/CrowdSourcedScience/releases/download/v6.2/CrowdSourcedScience-v6.2.zip?auth_key=1796751554-9c495974ea3349ed93cb6ca73eae4ca3-0-3eaa649880b1db216a04df121d50959c&size=459262&expireAt=1796751554",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "F5C7A32FCA3B8CFB912CF1E20508F178B239A3A0",
+        "sha256": "D452FAEB3CF4E1FE06325C713EE8D3F4419796433B83889760DF2AFBD29E2307"
+    },
+    "download_size": 459262,
+    "identifier": "CrowdSourcedScience",
+    "install": [
+        {
+            "find": "CrowdSourcedScience",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 902548,
+    "ksp_version_min": "1.8.0",
+    "license": "CC-BY-NC-SA-4.0",
+    "name": "Crowd Sourced Science [PRO-KCMIRROR]",
+    "release_date": "2026-12-06T23:13:40Z",
+    "resources": {
+        "bugtracker": "https://github.com/DuoDex/CrowdSourcedScience/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/92332-css/",
+        "manual": "https://github.com/DuoDex/CrowdSourcedScience/wiki",
+        "metanetkan": "https://raw.githubusercontent.com/DuoDex/CrowdSourcedScience/master/CrowdSourcedScience.netkan",
+        "remote-avc": "https://raw.githubusercontent.com/DuoDex/CrowdSourcedScience/master/GameData/CrowdSourcedScience/CrowdSourcedScience.version",
+        "repository": "https://github.com/DuoDex/CrowdSourcedScience"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "science"
+    ],
+    "version": "v6.2",
+    "x_generated_by": "netkan"
+}
