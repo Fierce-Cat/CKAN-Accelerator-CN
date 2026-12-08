@@ -1,0 +1,91 @@
+{
+    "abstract": "Realistic battery simulation for KSP - storage (StoredCharge) and power (ElectricCharge), chemistry-based variants, wear, thermal effects and tech progression. Continuation of Blackliner's RealBattery. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": [
+        "Blackliner",
+        "Rjoande"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "CommunityResourcePack"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Rjoande/RealBattery/releases/download/v3.4.7/RealBattery_v3.4.7.zip?auth_key=1796851205-785646fe21954d7fbe132f3bf136c66f-0-80c2ce93aebff06f03949df4de8def39&size=6804769&expireAt=1796851205",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "A5F17E34238EB4004DB021EA1B595E4183EBF489",
+        "sha256": "39B44F92B7905FA31C2498CD158F49D0F3B80D5F8560D99D580440A0323EED4F"
+    },
+    "download_size": 6804769,
+    "identifier": "RealBattery",
+    "install": [
+        {
+            "file": "GameData/RealBattery",
+            "install_to": "GameData"
+        },
+        {
+            "file": "GameData/RealBatteryExpansion",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 23234347,
+    "ksp_version_max": "1.12.5",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "localizations": [
+        "en-us",
+        "es-es",
+        "fr-fr",
+        "it-it",
+        "ru",
+        "zh-cn"
+    ],
+    "name": "RealBattery Recharged [PRO-KCMIRROR]",
+    "recommends": [
+        {
+            "name": "LoadingTipsPlus"
+        },
+        {
+            "name": "SystemHeat"
+        }
+    ],
+    "release_date": "2026-12-07T19:46:37Z",
+    "resources": {
+        "bugtracker": "https://github.com/Rjoande/RealBattery/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/227955-112x-realbattery-recharged-v2-realistic-battery-simulation/",
+        "manual": "https://github.com/Rjoande/RealBattery/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/Rjoande/RealBattery/master/GameData/RealBattery/RealBattery.version",
+        "repository": "https://github.com/Rjoande/RealBattery"
+    },
+    "spec_version": 1,
+    "suggests": [
+        {
+            "name": "CommunityTechTree"
+        },
+        {
+            "name": "DynamicBatteryStorage"
+        },
+        {
+            "name": "DangItContinued"
+        },
+        {
+            "name": "BonVoyage"
+        },
+        {
+            "name": "ConformalDecals"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "parts",
+        "physics",
+        "config"
+    ],
+    "version": "v3.4.7",
+    "x_generated_by": "netkan"
+}

@@ -1,0 +1,63 @@
+{
+    "abstract": "Complete rework of LiOn-0 original mod Antenna Helper",
+    "author": "wurmi",
+    "conflicts": [
+        {
+            "name": "AntennaHelper"
+        },
+        {
+            "name": "RemoteTech"
+        }
+    ],
+    "depends": [
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        }
+    ],
+    "download": [
+        "https://github.com/Richi0D/AHNext/releases/download/1.0.14/AntennaHelperNext.zip",
+        "https://spacedock.info/mod/4029/Antenna%20Helper%20Next/download/1.0.14"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "27A6C88EEB6B9D63D0957928E4481A044EE6C973",
+        "sha256": "3EE6CE4571CB8E60D869873B7CACB73F78781CB19E9669C6D29E20432F9D8BE8"
+    },
+    "download_size": 131847,
+    "identifier": "AntennaHelperNext",
+    "install_size": 203422,
+    "ksp_version_max": "1.12.5",
+    "ksp_version_min": "1.12",
+    "license": "MIT",
+    "localizations": [
+        "de-de",
+        "en-us",
+        "es-es",
+        "fr-fr",
+        "it-it",
+        "ja",
+        "ru",
+        "zh-cn"
+    ],
+    "name": "Antenna Helper Next",
+    "release_date": "2026-12-07T22:19:46.175452Z",
+    "resources": {
+        "bugtracker": "https://github.com/Richi0D/AHNext/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/229153-112-antenna-helper-next/",
+        "remote-avc": "https://github.com/Richi0D/AHNext/raw/refs/heads/main/GameData/AntennaHelperNext/AntennaHelperNext.version",
+        "repository": "https://github.com/Richi0D/AHNext",
+        "spacedock": "https://spacedock.info/mod/4029/Antenna%20Helper%20Next",
+        "x_screenshot": "https://spacedock.info/content/wurmi_178680/Antenna_Helper_Next/Antenna_Helper_Next-1762973764.png"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "plugin",
+        "information",
+        "comms"
+    ],
+    "version": "1.0.14",
+    "x_generated_by": "netkan"
+}
