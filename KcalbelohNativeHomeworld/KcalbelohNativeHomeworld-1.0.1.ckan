@@ -1,0 +1,45 @@
+{
+    "abstract": "have you ever wanted to use \"DistanceFactor = 0\"? does the fact that the KSC scene is pretty broken annoy you? this patch is for you!",
+    "author": "graphine",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "min_version": "2:release-1.12.1-255",
+            "name": "Kopernicus"
+        },
+        {
+            "name": "KcalbelohSystem"
+        }
+    ],
+    "download": [
+        "https://github.com/OverThereNotHere/KcalbelohNativeHomeworld/releases/download/v1.0.1/KcalbelohNativeHomeworld-v1.0.1.zip",
+        "https://spacedock.info/mod/4898/Kcalbeloh%20Native%20Homeworld/download/v1.0.1"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "879B6B8FA352150FFA8721DFBA9CAD3803358736",
+        "sha256": "1DD9FCE9FE2430FA8BC13414A2B824C7327BCA4AFFAF45D1FC41E61C5667ADF9"
+    },
+    "download_size": 13893,
+    "identifier": "KcalbelohNativeHomeworld",
+    "install_size": 37878,
+    "ksp_version": "1.12.5",
+    "license": "GPL-3.0",
+    "name": "Kcalbeloh Native Homeworld",
+    "release_date": "2026-11-27T01:39:26.770575Z",
+    "resources": {
+        "bugtracker": "https://github.com/OverThereNotHere/KcalbelohNativeHomeworld/issues",
+        "repository": "https://github.com/OverThereNotHere/KcalbelohNativeHomeworld",
+        "spacedock": "https://spacedock.info/mod/4898/Kcalbeloh%20Native%20Homeworld"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "version": "1.0.1",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}

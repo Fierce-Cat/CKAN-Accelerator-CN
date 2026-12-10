@@ -1,0 +1,38 @@
+{
+    "abstract": "Realistic physics for KSP 1.12: gravity gradient torque, dynamic wind & turbulence, and fuel slosh. Each can be toggled and tuned in-game.",
+    "author": "BTWinfo",
+    "download": "https://spacedock.info/mod/4942/Kerbal%20Dynamics%20Suite/download/0.1.0",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "0840B65B6D7F7963009F2E5477F34DAF3E9DC490",
+        "sha256": "D52F9848BC7296D591A90F26E8E6968E8CB7B06CF228FF0EE53DB7E9EEF773BB"
+    },
+    "download_size": 34514,
+    "identifier": "KerbalDynamicsSuite",
+    "install": [
+        {
+            "find": "KDS",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 31399,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "Kerbal Dynamics Suite",
+    "release_date": "2026-12-08T10:35:31.995943Z",
+    "resources": {
+        "bugtracker": "https://github.com/BTWinfo/Kerbal-Dynamics-Suite/issues",
+        "repository": "https://github.com/BTWinfo/Kerbal-Dynamics-Suite",
+        "spacedock": "https://spacedock.info/mod/4942/Kerbal%20Dynamics%20Suite",
+        "x_screenshot": "https://spacedock.info/content/BTWinfo_196779/Kerbal_Dynamics_Suite/Kerbal_Dynamics_Suite-1796756218.png"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "config",
+        "plugin"
+    ],
+    "version": "0.1.0",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}

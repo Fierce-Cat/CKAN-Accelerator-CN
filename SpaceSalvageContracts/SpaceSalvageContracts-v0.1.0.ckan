@@ -1,0 +1,47 @@
+{
+    "abstract": "Contract Configurator contracts that pay you to grab real debris in orbit with a claw and bring it home. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "celino",
+    "depends": [
+        {
+            "min_version": "v2.14.0",
+            "name": "ContractConfigurator"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/celino/SpaceSalvageContracts/releases/download/v0.1.0/SpaceSalvageContracts-0.1.0.zip?auth_key=1797035164-667d503bc7bf4ef9b5fb89d25bf4cac4-0-15fb7e84f2249ad90ccca843b60e7f61&size=85141&expireAt=1797035164",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "0C9C3663AD729F133B279364798C64328E6B96C4",
+        "sha256": "890609B479238BC25160164EE6662EFB1E6930D32CD424FDA48150C057174C47"
+    },
+    "download_size": 85141,
+    "identifier": "SpaceSalvageContracts",
+    "install": [
+        {
+            "find": "SpaceSalvageContracts",
+            "install_to": "GameData/ContractPacks"
+        }
+    ],
+    "install_size": 85109,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "localizations": [
+        "en-us",
+        "pt-br"
+    ],
+    "name": "Space Salvage Contracts [PRO-KCMIRROR]",
+    "release_date": "2026-12-08T10:43:41Z",
+    "resources": {
+        "bugtracker": "https://github.com/celino/SpaceSalvageContracts/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232313-112x-space-salvage-contracts-get-paid-to-bring-space-junk-home-early-test-build-010/",
+        "remote-avc": "https://raw.githubusercontent.com/celino/SpaceSalvageContracts/master/GameData/ContractPacks/SpaceSalvageContracts/SpaceSalvageContracts.version",
+        "repository": "https://github.com/celino/SpaceSalvageContracts"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "config",
+        "career"
+    ],
+    "version": "v0.1.0",
+    "x_generated_by": "netkan"
+}
