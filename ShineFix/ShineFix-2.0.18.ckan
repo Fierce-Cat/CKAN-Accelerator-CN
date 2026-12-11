@@ -1,0 +1,56 @@
+{
+    "abstract": "a simple mod returning gloss and shininess to the stock parts",
+    "author": "rockmeowstar",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Harmony2"
+        },
+        {
+            "name": "Deferred"
+        },
+        {
+            "name": "Shabby"
+        }
+    ],
+    "download": [
+        "https://github.com/rockmeowstar/KSP_ShineFix/releases/download/2.0.18/ShineFix-2.0.18.zip",
+        "https://spacedock.info/mod/3764/ShineFix/download/2.0.18"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "B870CA75DA66A28F996BA2B499359158A78721BD",
+        "sha256": "94FC3128AEC88767150FDB25270D996941D946E2FEF05F893E2D6C27B1DB0D99"
+    },
+    "download_size": 179993074,
+    "identifier": "ShineFix",
+    "install": [
+        {
+            "find": "000_ShineFixDynamic",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 186906821,
+    "ksp_version": "1.12.5",
+    "license": "GPL-3.0",
+    "name": "ShineFix",
+    "release_date": "2026-12-11T08:09:17.877304Z",
+    "resources": {
+        "bugtracker": "https://github.com/rockmeowstar/KSP_ShineFix/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/225969-1125-shinefix-adds-proper-reflections-to-kerbal-space-program-1/",
+        "license": "https://github.com/rockmeowstar/KSP_ShineFix/blob/main/LICENSE",
+        "repository": "https://github.com/rockmeowstar/KSP_ShineFix",
+        "spacedock": "https://spacedock.info/mod/3764/ShineFix",
+        "x_screenshot": "https://spacedock.info/content/rockmeowstar_143017/ShineFix/ShineFix-1731717511.jpg"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "config",
+        "plugin",
+        "graphics"
+    ],
+    "version": "2.0.18",
+    "x_generated_by": "netkan"
+}
