@@ -1,0 +1,48 @@
+{
+    "abstract": "A Kerbal Space Program mod that adds an avionics-style telemetry panel: local time, day/night phase, sun position, atmosphere, and position. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Rjoande",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "ToolbarController"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/Rjoande/SituationalAwareness/releases/download/v0.2.6/SituationalAwareness_v0.2.6.zip?auth_key=1797210901-4d1d3d0d904f4c4d9c4461c6fb21848a-0-5a4bd1d7ed22baf6f4ff1ebd1aa39bd5&size=141673&expireAt=1797210901",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "8CF1D8724F825CDAF76F8FD9961F81602ED09AEC",
+        "sha256": "C137DED68F9E57FE044AD0E3CAE04CFF17B232120497934AD4EBE81C547E999D"
+    },
+    "download_size": 141673,
+    "identifier": "SituationalAwareness",
+    "install_size": 334344,
+    "ksp_version_max": "1.12.5",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "localizations": [
+        "en-us",
+        "it-it"
+    ],
+    "name": "Situational Awareness [PRO-KCMIRROR]",
+    "release_date": "2026-12-12T00:38:53Z",
+    "resources": {
+        "bugtracker": "https://github.com/Rjoande/SituationalAwareness/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/231631-1125-situational-awareness-avionics-style-telemetry-panel/#comment-4537977",
+        "remote-avc": "https://raw.githubusercontent.com/Rjoande/SituationalAwareness/main/GameData/SituationalAwareness/SituationalAwareness.version",
+        "repository": "https://github.com/Rjoande/SituationalAwareness"
+    },
+    "spec_version": 1,
+    "suggests": [
+        {
+            "name": "EnvironmentalVisualEnhancements"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "information"
+    ],
+    "version": "0.2.6",
+    "x_generated_by": "netkan"
+}
