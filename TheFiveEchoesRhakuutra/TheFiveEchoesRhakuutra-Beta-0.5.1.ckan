@@ -1,0 +1,85 @@
+{
+    "abstract": "Configs and textures for the Rhakuutra System, the system replacer part of The Five Echoes [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": [
+        "Space Fox Oprissmian"
+    ],
+    "conflicts": [
+        {
+            "name": "CelestialHarmony"
+        },
+        {
+            "name": "RealSolarSystem"
+        }
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "min_version": "2:release-1.12.1-253",
+            "name": "Kopernicus"
+        },
+        {
+            "name": "AdvancedPQSTools"
+        },
+        {
+            "name": "VertexHeightOblateAdvanced"
+        },
+        {
+            "name": "TheFiveEchoesCore"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/TheFiveEchoes/TheFiveEchoes/releases/download/Beta-0.5.1/TheFiveEchoes-Rhakuutra.zip?auth_key=1797486817-04d652a08b3748a68a64c32a92ed0286-0-aa52c41be8963213416eb3bb840f6c5c&size=233873904&expireAt=1797486817",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "24FA0C6043CE78E8BEEC36B57A9BAE964D932504",
+        "sha256": "0C2C9C4D5A1965DC240CFDC7F2CC47025CF000A3150117A4A807062C78C38155"
+    },
+    "download_size": 233873904,
+    "identifier": "TheFiveEchoesRhakuutra",
+    "install": [
+        {
+            "file": "GameData/TheFiveEchoes/_Systems/Rhakuutra",
+            "install_to": "GameData/TheFiveEchoes/_Systems"
+        }
+    ],
+    "install_size": 682025600,
+    "ksp_version_max": "1.13.99",
+    "ksp_version_min": "1.12.0",
+    "license": "CC-BY-NC-SA-4.0",
+    "localizations": [
+        "en-us"
+    ],
+    "name": "The Five Echoes - Rhakuutra [PRO-KCMIRROR]",
+    "recommends": [
+        {
+            "name": "TheFiveEchoesRSA"
+        }
+    ],
+    "release_date": "2026-12-15T04:47:57Z",
+    "resources": {
+        "bugtracker": "https://github.com/TheFiveEchoes/TheFiveEchoes/issues",
+        "repository": "https://github.com/TheFiveEchoes/TheFiveEchoes"
+    },
+    "spec_version": "v1.2",
+    "suggests": [
+        {
+            "name": "ParallaxContinued"
+        },
+        {
+            "name": "Scatterer"
+        },
+        {
+            "name": "Scatterer-config"
+        },
+        {
+            "name": "TiltEm-Continued"
+        }
+    ],
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "version": "Beta-0.5.1",
+    "x_generated_by": "netkan"
+}

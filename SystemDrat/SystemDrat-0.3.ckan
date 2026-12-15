@@ -1,0 +1,47 @@
+{
+    "abstract": "A new star system",
+    "author": "Univvurs1",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        },
+        {
+            "name": "VertexHeightOblateAdvanced"
+        }
+    ],
+    "download": "https://spacedock.info/mod/3897/System%20Drat/download/0.3",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "AB04EE85A68A7EAF7C2FEBE3CBEC99CFFE8F8841",
+        "sha256": "C9CCFE1AADEFAD1E4FDBDA4B6A603DC2BD819343A50FA60696FCE0C78D0E9A8C"
+    },
+    "download_size": 54440317,
+    "identifier": "SystemDrat",
+    "install": [
+        {
+            "find": "SD",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 200909796,
+    "ksp_version": "1.12.5",
+    "license": "MIT",
+    "name": "System Drat",
+    "release_date": "2026-12-14T23:33:00.230137Z",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/227965-drat-system/",
+        "spacedock": "https://spacedock.info/mod/3897/System%20Drat",
+        "x_screenshot": "https://spacedock.info/content/Univvurs1_141361/System_Drat/System_Drat-1748279478.png"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "version": "0.3",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}
