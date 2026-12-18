@@ -1,0 +1,52 @@
+{
+    "abstract": "Cinematic, physically grounded nuclear weapons for BDArmory (KSP 1.12), including the Tsar Bomba [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Callum",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Harmony2"
+        },
+        {
+            "min_version": "2:v1.12.0.0",
+            "name": "BDArmoryForRunwayProject"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/CRsquared64/BDNukes/releases/download/v2.2.0/BDNukes-2.2.0.zip?auth_key=1797694345-37e82c8a11b44877a2e29c89fc7c5777-0-37ca2cab41e6ada811cb44ca76aa3d2c&size=21246130&expireAt=1797694345",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "14E878F9B83BF59B090BC84334739247EE928C34",
+        "sha256": "FE7D090417EDF661B5501DF89C77BF6747B72400E8F6DA426EFCB1526653D582"
+    },
+    "download_size": 21246130,
+    "identifier": "BDNukes",
+    "install_size": 26231646,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "MIT",
+    "name": "BDNukes [PRO-KCMIRROR]",
+    "release_date": "2026-12-18T00:55:36Z",
+    "resources": {
+        "bugtracker": "https://github.com/CRsquared64/BDNukes/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232068-112x-bdnukes-v100-cinematic-nuclear-weapons-for-bdarmory-tsar-bomba-icbms-mirvs-fallout",
+        "remote-avc": "https://raw.githubusercontent.com/CRsquared64/BDNukes/main/GameData/BDNukes/BDNukes.version",
+        "repository": "https://github.com/CRsquared64/BDNukes",
+        "x_screenshot": "https://raw.githubusercontent.com/CRsquared64/BDNukes/main/docs/screenshots/01-ground-burst-mushroom.jpg"
+    },
+    "spec_version": 1,
+    "suggests": [
+        {
+            "name": "BDArmoryExtended"
+        }
+    ],
+    "tags": [
+        "plugin",
+        "parts",
+        "graphics",
+        "sound",
+        "combat"
+    ],
+    "version": "v2.2.0",
+    "x_generated_by": "netkan"
+}
