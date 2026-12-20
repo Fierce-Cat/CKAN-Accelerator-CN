@@ -1,0 +1,54 @@
+{
+    "abstract": "I made kerbin a moon cuz... I can",
+    "author": "Univvurs1",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Kopernicus"
+        },
+        {
+            "name": "VertexHeightOblateAdvanced"
+        }
+    ],
+    "download": "https://spacedock.info/mod/3879/Prorp%20system/download/0.5",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "232DE96ACEAF87DC1C48DDEF275F3F8407747D26",
+        "sha256": "32C7D450B5293F0BC918364736B348F1A3A450112DE26ABE91108479952CAB3A"
+    },
+    "download_size": 79998680,
+    "identifier": "ProrpSystem",
+    "install": [
+        {
+            "find": "Porp",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 203529369,
+    "ksp_version": "1.12.5",
+    "license": "MIT",
+    "name": "Prorp system",
+    "release_date": "2026-12-18T22:36:08.61175Z",
+    "resources": {
+        "spacedock": "https://spacedock.info/mod/3879/Prorp%20system",
+        "x_screenshot": "https://spacedock.info/content/Univvurs1_141361/Prorp_system/Prorp_system-1797633401.png"
+    },
+    "spec_version": "v1.4",
+    "suggests": [
+        {
+            "name": "Scatterer"
+        },
+        {
+            "name": "EnvironmentalVisualEnhancements"
+        }
+    ],
+    "tags": [
+        "config",
+        "planet-pack"
+    ],
+    "version": "1:0.5",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}

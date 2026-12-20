@@ -1,0 +1,39 @@
+{
+    "abstract": "kRPC allows you to control the game from external programs. It comes with client libraries for several popular languages including Python, C++, C#, Java and Lua. Programs communicate with the game over a TCP/IP connection, and can be configured to work on just the local machine or even over the wider internet. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": [
+        "djungelorm",
+        "GaryDeco"
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/krpc/krpc/releases/download/v0.9.0/krpc-0.9.0.zip?auth_key=1797865716-5103f02d42ce456aa90129cf2dae7229-0-1928d410b7976db99aa7c02a0828ff13&size=1581018&expireAt=1797865716",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "D0E528CFD88ECB6C632E7FBF7FF4A78B20105A80",
+        "sha256": "70C3B97466968A51A4D2F3D2B9F6ABE9CF07A1C6E6711EC68F757683EB582858"
+    },
+    "download_size": 1581018,
+    "identifier": "kRPC",
+    "install_size": 8260873,
+    "ksp_version": "1.12.5",
+    "license": "GPL-3.0",
+    "name": "kRPC: Remote Procedure Call Server [PRO-KCMIRROR]",
+    "release_date": "2026-12-19T21:17:30Z",
+    "resources": {
+        "bugtracker": "https://github.com/krpc/krpc/issues",
+        "homepage": "http://krpc.github.io/krpc",
+        "remote-avc": "http://ksp-avc.cybutek.net/version.php?id=254",
+        "repository": "https://github.com/krpc/krpc"
+    },
+    "spec_version": 1,
+    "tags": [
+        "plugin",
+        "app",
+        "control"
+    ],
+    "version": "v0.9.0",
+    "x_generated_by": "netkan"
+}

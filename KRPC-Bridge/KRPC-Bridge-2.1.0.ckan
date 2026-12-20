@@ -14,7 +14,7 @@
         }
     ],
     "description": "Adds kRPC services for what kRPC does not reach by itself: per-engine throttle and gimbal control and an attitude controller that runs on the physics step, telemetry at the physics rate, delta-v and staging from a script, and, by reflection, FMRS Continued (fly a dropped booster from a script and read what its recovery earned), OfCourseIStillLoveYou (restore Hullcam camera streams that a flight-scene reload silently drops) and Trajectories (impact prediction and descent profile). Also adds an ordered event log so a script can observe an instant rather than sampling a value. Each integration is a separate plugin assembly and degrades independently: a mod you do not have simply reports available = false. Built against kRPC 0.7.0. The booster catch tower is the separate, optional TowerCatch package.",
-    "download": "https://hk-github.mirror.kerbcat.cn/github/romsti/krpc_bridge/releases/download/v2.1.0/KRPC.Bridge-2.1.0.zip?auth_key=1797780502-b3ae2bf161d849b0b5003276d9983dc5-0-81004c8c6c6ac2867f8f26ed7851e0f1&size=458295&expireAt=1797780502",
+    "download": "https://hk-github.mirror.kerbcat.cn/github/romsti/krpc_bridge/releases/download/v2.1.0/KRPC.Bridge-2.1.0.zip?auth_key=1797865718-8fbc9422dc7b4e7287a8396aed2aa6bd-0-f3c7d05a847fdc2212f31d6afd05769f&size=458295&expireAt=1797865718",
     "download_content_type": "application/zip",
     "download_hash": {
         "sha1": "B5BB59BAC5FD446B42D0FE72A3B9BEEFD66A0B38",
