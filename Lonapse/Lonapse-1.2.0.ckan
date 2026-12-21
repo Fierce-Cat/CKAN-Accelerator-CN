@@ -1,0 +1,51 @@
+{
+    "abstract": "Radio chatter mod for Kerbal Space Program that reacts dynamically to your flight and EVA.",
+    "author": "D3rpyy",
+    "conflicts": [
+        {
+            "name": "Chatterer"
+        }
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        }
+    ],
+    "download": [
+        "https://github.com/D3rpyy/KSP-Lonapse/releases/download/v1.2.0/Lonapse-1.2.0.zip",
+        "https://spacedock.info/mod/4786/Lonapse/download/1.2.0"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "AFC4841CA4E158B8B89BBCBD649EB49B00B8C1FF",
+        "sha256": "E817A1F10B940311AF51DD33C74F35C2D31CD992C9A11EFD6BEB102CC1D3C261"
+    },
+    "download_size": 86033767,
+    "identifier": "Lonapse",
+    "install_size": 136816950,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": [
+        "MIT",
+        "CC-BY-4.0",
+        "GPL-3.0"
+    ],
+    "name": "Lonapse",
+    "release_date": "2026-12-20T18:37:34.822609Z",
+    "resources": {
+        "bugtracker": "https://github.com/D3rpyy/KSP-Lonapse/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232071-lonapse-dynamic-radio-chatter-for-crew-and-probes/",
+        "remote-avc": "https://raw.githubusercontent.com/D3rpyy/KSP-Lonapse/main/GameData/Lonapse/Lonapse.version",
+        "repository": "https://github.com/D3rpyy/KSP-Lonapse",
+        "spacedock": "https://spacedock.info/mod/4786/Lonapse",
+        "x_screenshot": "https://spacedock.info/content/D3rpyy_194488/Lonapse/Lonapse-1793741799.png"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "plugin",
+        "sound",
+        "crewed"
+    ],
+    "version": "1.2.0",
+    "x_generated_by": "netkan"
+}

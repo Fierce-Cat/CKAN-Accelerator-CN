@@ -1,0 +1,83 @@
+{
+    "abstract": "FAR replaces KSP's stock part-centered aerodynamics model with one based on real-life physics. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": [
+        "ferram4",
+        "JonnyOThan"
+    ],
+    "conflicts": [
+        {
+            "name": "AerodynamicModel"
+        }
+    ],
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "ModularFlightIntegrator"
+        },
+        {
+            "name": "TweakScale-Redist"
+        },
+        {
+            "name": "KSPBurst"
+        },
+        {
+            "min_version": "1.36.0",
+            "name": "KSPCommunityFixes"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/KSPModStewards/Ferram-Aerospace-Research/releases/download/v0.17.0.10_testing/FAR_0.17.0.10_testing.zip?auth_key=1797953483-0c9e1ad8eb664e8a92c2b5b2f2162e70-0-8e2a28faa01d59c1a3986e3552e1a74b&size=2871974&expireAt=1797953483",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha256": "B9BA3488EE25F017E733228016DA95FBF906F41ABD494BDE9A22BD00BA6E5242"
+    },
+    "download_size": 2871974,
+    "identifier": "FerramAerospaceResearchContinued",
+    "install": [
+        {
+            "file": "GameData/FerramAerospaceResearch",
+            "filter": [
+                "config.xml",
+                "Scale_Redist.dll"
+            ],
+            "install_to": "GameData"
+        },
+        {
+            "comment": "FAR example craft",
+            "file": "Ships",
+            "install_to": "Ships"
+        }
+    ],
+    "install_size": 4498910,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "GPL-3.0",
+    "localizations": [
+        "de-de",
+        "en-us",
+        "ru",
+        "zh-cn"
+    ],
+    "name": "Ferram Aerospace Research Continued [PRO-KCMIRROR]",
+    "provides": [
+        "AerodynamicModel",
+        "FAR"
+    ],
+    "release_date": "2026-12-20T08:11:05Z",
+    "release_status": "testing",
+    "resources": {
+        "bugtracker": "https://github.com/KSPModStewards/Ferram-Aerospace-Research/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/179445-*",
+        "manual": "https://github.com/KSPModStewards/Ferram-Aerospace-Research/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/dkavolis/Ferram-Aerospace-Research/master/GameData/FerramAerospaceResearch/FAR.version",
+        "repository": "https://github.com/KSPModStewards/Ferram-Aerospace-Research"
+    },
+    "spec_version": "v1.36",
+    "tags": [
+        "plugin",
+        "physics"
+    ],
+    "version": "3:0.17.0.10",
+    "x_generated_by": "netkan"
+}
