@@ -1,0 +1,58 @@
+{
+    "abstract": "Wenchang_Satellite_Launch_Center",
+    "author": [
+        "IcecoveryStudio",
+        "ladeng",
+        "LJT0908"
+    ],
+    "conflicts": [
+        {
+            "name": "WenchangSatelliteLaunchCenter"
+        }
+    ],
+    "depends": [
+        {
+            "name": "KerbalKonstructs"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4827/Wenchang%20Satellite%20Launch%20Center%20Continued/download/1.2.1",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "A286544A27C85B55CFC08AA71C6571A2C9F29D6D",
+        "sha256": "7B662173F5851E928AFD1312CE97A930DAAF6A07E57A1F5536E91364EE88E5D5"
+    },
+    "download_size": 80372242,
+    "identifier": "WenchangSatelliteLaunchCenterContinued",
+    "install": [
+        {
+            "find": "Kerwis",
+            "install_to": "GameData"
+        },
+        {
+            "filter_regexp": "\\.cs$",
+            "find": "WenchangFix",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 157187869,
+    "ksp_version": "1.12.5",
+    "license": "CC-BY-SA-4.0",
+    "name": "Wenchang Satellite Launch Center Continued",
+    "release_date": "2026-12-21T10:57:06.202379Z",
+    "resources": {
+        "bugtracker": "https://github.com/ljt98/Wenchang_Satellite_Launch_Center/issues",
+        "homepage": "https://github.com/ljt98/Wenchang_Satellite_Launch_Center",
+        "repository": "https://github.com/ljt98/Wenchang_Satellite_Launch_Center",
+        "spacedock": "https://spacedock.info/mod/4827/Wenchang%20Satellite%20Launch%20Center%20Continued",
+        "x_screenshot": "https://spacedock.info/content/LJT0908_191363/Wenchang_Satellite_Launch_Center/Wenchang_Satellite_Launch_Center-1795003164.jpg"
+    },
+    "spec_version": "v1.10",
+    "tags": [
+        "buildings",
+        "config",
+        "plugin"
+    ],
+    "version": "1.2.1",
+    "x_generated_by": "netkan",
+    "x_via": "Automated SpaceDock CKAN submission"
+}
