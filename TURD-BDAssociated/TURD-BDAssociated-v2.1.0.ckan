@@ -1,0 +1,61 @@
+{
+    "abstract": "Collection of Textures Unlimited recolours for BD Armory expansion packs [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Spartwo",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "TexturesUnlimited"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/KerbalPowers/TURD-BDArmory/releases/download/v2.1.0/TU_BD_Associated_Recolour.zip?auth_key=1798216135-75ee4781cb1b4cbebe93d321497f5187-0-4e8ec7ca1ddd806017846fe7cd5d4d6b&size=63009713&expireAt=1798216135",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "70D72567B5CB716E4B64CB40F729B38ACE43AFBF",
+        "sha256": "965960F17671C311CF27E625DC6BDF4461242406D16B178A22FBA9013F8540FF"
+    },
+    "download_size": 63009713,
+    "identifier": "TURD-BDAssociated",
+    "install": [
+        {
+            "find": "TU_BD_Associated_Recolour",
+            "install_to": "GameData/TURD"
+        }
+    ],
+    "install_size": 345752915,
+    "license": "CC-BY-NC-SA-4.0",
+    "name": "TURD - BD Associated [PRO-KCMIRROR]",
+    "release_date": "2026-12-23T22:32:15Z",
+    "resources": {
+        "discussions": "https://github.com/KerbalPowers/TURD-BDArmory/discussions",
+        "repository": "https://github.com/KerbalPowers/TURD-BDArmory"
+    },
+    "spec_version": "v1.4",
+    "suggests": [
+        {
+            "name": "KerbalPowersArmory"
+        },
+        {
+            "name": "RefurbishedArmory"
+        },
+        {
+            "name": "NAS"
+        },
+        {
+            "name": "BDArmoryExtended"
+        },
+        {
+            "name": "Wraithforge"
+        },
+        {
+            "name": "AviatorArsenal"
+        }
+    ],
+    "tags": [
+        "config",
+        "graphics"
+    ],
+    "version": "v2.1.0",
+    "x_generated_by": "netkan"
+}

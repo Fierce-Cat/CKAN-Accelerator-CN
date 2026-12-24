@@ -1,0 +1,44 @@
+{
+    "abstract": "Collection of Textures Unlimited recolours for BD Armory [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "Spartwo",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "TexturesUnlimited"
+        },
+        {
+            "name": "BDArmory"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/KerbalPowers/TURD-BDArmory/releases/download/v2.1.0/TU_BD_Recolour.zip?auth_key=1798216134-93805dc7ae754fc1b3a88f4b4ac5a112-0-deeb92eae1768758a0b8ee314d438958&size=12599328&expireAt=1798216134",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "94A83EB1EFC9E8A71E4236E72990D12F4A666238",
+        "sha256": "32F82AA99964A412320A041F109CA142383AF373687FF435DA550E5798E0492A"
+    },
+    "download_size": 12599328,
+    "identifier": "TURD-BDArmory",
+    "install": [
+        {
+            "find": "TU_BD_Recolour",
+            "install_to": "GameData/TURD"
+        }
+    ],
+    "install_size": 70668434,
+    "license": "CC-BY-NC-SA-4.0",
+    "name": "TURD - BD Armory [PRO-KCMIRROR]",
+    "release_date": "2026-12-23T22:32:02Z",
+    "resources": {
+        "discussions": "https://github.com/KerbalPowers/TURD-BDArmory/discussions",
+        "repository": "https://github.com/KerbalPowers/TURD-BDArmory"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "config",
+        "graphics"
+    ],
+    "version": "v2.1.0",
+    "x_generated_by": "netkan"
+}

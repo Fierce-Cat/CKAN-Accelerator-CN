@@ -1,0 +1,48 @@
+{
+    "abstract": "Night vision mod for Kerbal Space Program — monochrome/green NV with brightness, vignette, grain and scanline controls",
+    "author": "garyblu71mods",
+    "depends": [
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        }
+    ],
+    "download": "https://spacedock.info/mod/4105/KerbVision%20IR/download/2.0.5",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "EA670E541D327BDB616BC8F153BB69DB362D6492",
+        "sha256": "561724F0FFAABE7655819D562504E44120C0751F1656C150916DB486A93DDA80"
+    },
+    "download_size": 851730,
+    "identifier": "KerbVisionIR",
+    "install": [
+        {
+            "filter_regexp": "\\.pdb$",
+            "find": "KerbVisionIR",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 1069696,
+    "ksp_version_max": "1.12.5",
+    "ksp_version_min": "1.12.3",
+    "license": "MIT",
+    "name": "KerbVisionIR",
+    "release_date": "2026-12-24T03:20:40.706055Z",
+    "resources": {
+        "bugtracker": "https://github.com/garyblu71mods/SimpleNV/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/229582-kerbvision-ir-night-vision-crt-effects-for-ksp/",
+        "remote-avc": "https://raw.githubusercontent.com/FlyMaker-Games/SimpleNV/main/GameData/KerbVisionIR/KerbVisionIR.version",
+        "repository": "https://github.com/garyblu71mods/SimpleNV",
+        "spacedock": "https://spacedock.info/mod/4105/KerbVision%20IR",
+        "x_screenshot": "https://spacedock.info/content/Garyblu71_177296/KerbVision_IR/KerbVision_IR-1773548108.png"
+    },
+    "spec_version": "v1.10",
+    "tags": [
+        "config",
+        "graphics"
+    ],
+    "version": "v2.0.5",
+    "x_generated_by": "netkan"
+}

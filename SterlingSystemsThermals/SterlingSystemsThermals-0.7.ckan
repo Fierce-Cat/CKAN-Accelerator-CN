@@ -1,0 +1,56 @@
+{
+    "abstract": "Radiators and shields (mostly conformal) and inline heatsinks [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "JadeOfMaar",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "SterlingSystemsAgency"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/JadeOfMaar/SterlingSystems/releases/download/0.7/SterlingSystems_Thermals_0.7.zip?auth_key=1798216135-325bfe3166da4641acad6b781e5ac086-0-899affd339b899cfce65c227c9684d2e&size=63148941&expireAt=1798216135",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "3CDDE74E2C842D98B16F7BF71F1BF3B90B6485EB",
+        "sha256": "D78AE202FA18505DCC04E55EA79D31340B91DF986DB2BE6CF0AF832D6C9AAE82"
+    },
+    "download_size": 63148941,
+    "identifier": "SterlingSystemsThermals",
+    "install": [
+        {
+            "find": "Thermals",
+            "install_to": "GameData/SterlingSystems"
+        }
+    ],
+    "install_size": 399612806,
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "name": "Sterling Thermals [PRO-KCMIRROR]",
+    "release_date": "2026-12-24T01:46:28Z",
+    "resources": {
+        "bugtracker": "https://github.com/JadeOfMaar/SterlingSystems/issues",
+        "discussions": "https://github.com/JadeOfMaar/SterlingSystems/discussions",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/219609-*/",
+        "manual": "https://github.com/JadeOfMaar/SterlingSystems/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/JadeOfMaar/SterlingSystems/main/GameData/SterlingSystems/Version/SterlingSystems.version",
+        "repository": "https://github.com/JadeOfMaar/SterlingSystems"
+    },
+    "spec_version": "v1.4",
+    "supports": [
+        {
+            "name": "CryoTanks"
+        },
+        {
+            "name": "FarFutureTechnologies"
+        }
+    ],
+    "tags": [
+        "parts"
+    ],
+    "version": "0.7",
+    "x_generated_by": "netkan"
+}
