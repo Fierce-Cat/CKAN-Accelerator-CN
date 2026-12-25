@@ -1,0 +1,54 @@
+{
+    "abstract": "PartSculptor is a part-scaling and face-morphing mod for KSP 1 [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "linuxgurugamer",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "SpaceTuxLibrary"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/linuxgurugamer/PartSculptor/releases/download/0.0.7.74/PartSculptor-1.12.5-0.0.7.74.zip?auth_key=1798301272-04d15a690f784347b653888cd4f1b5b1-0-9d25f08f8350d3c4ea66a8279fb1a5f9&size=1735806&expireAt=1798301272",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha256": "10DB80CA59994F149ACE0D982F9CA81A96A8CDCA08BDC19B3574A13F6DC61FBC"
+    },
+    "download_size": 1735806,
+    "identifier": "PartSculptor",
+    "install": [
+        {
+            "filter_regexp": "\\.pdb$",
+            "find": "PartSculptor",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 2721981,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "CC-BY-NC-SA",
+    "localizations": [
+        "en-us"
+    ],
+    "name": "Part Sculptor [PRO-KCMIRROR]",
+    "release_date": "2026-12-24T11:57:31Z",
+    "release_status": "testing",
+    "resources": {
+        "bugtracker": "https://github.com/linuxgurugamer/PartSculptor/issues",
+        "remote-avc": "https://raw.githubusercontent.com/linuxgurugamer/PartSculptor/refs/heads/master/PartSculptor.version",
+        "repository": "https://github.com/linuxgurugamer/PartSculptor"
+    },
+    "spec_version": "v1.36",
+    "tags": [
+        "config",
+        "plugin"
+    ],
+    "version": "0.0.7.74",
+    "x_generated_by": "netkan"
+}

@@ -1,0 +1,47 @@
+{
+    "abstract": "Better looking Waterfall FX for KSP's RCS thrusters.",
+    "author": "yobeefjerky",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Waterfall"
+        }
+    ],
+    "download": [
+        "https://github.com/yobeefjerkyYBJ/BetterRCS_KSP/releases/download/v0.2.0/z_BetterRCSv0.2.0.zip",
+        "https://spacedock.info/mod/4083/BetterRCS/download/v0.2.0"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "CF788F5FC647F1AF6EF172C2354A3BED9227869B",
+        "sha256": "53BDFCCD0F79026F66F00AA470F959D0C0B53F7491011639C5E63EFB99C7B45B"
+    },
+    "download_size": 16946,
+    "identifier": "BetterRCS",
+    "install": [
+        {
+            "find": "z_BetterRCS",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 138777,
+    "ksp_version": "1.12.5",
+    "license": "unknown",
+    "name": "BetterRCS",
+    "release_date": "2026-12-24T11:46:13.425889Z",
+    "resources": {
+        "bugtracker": "https://github.com/yobeefjerkyYBJ/BetterRCS_KSP/issues",
+        "repository": "https://github.com/yobeefjerkyYBJ/BetterRCS_KSP",
+        "spacedock": "https://spacedock.info/mod/4083/BetterRCS",
+        "x_screenshot": "https://spacedock.info/content/yobeefjerky_179441/BetterRCS/BetterRCS-1770918805.png"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "config",
+        "graphics"
+    ],
+    "version": "v0.2.0",
+    "x_generated_by": "netkan"
+}
