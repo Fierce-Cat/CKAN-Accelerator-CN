@@ -1,0 +1,60 @@
+{
+    "abstract": "PartSculptor is a part-scaling and face-morphing mod for KSP 1",
+    "author": "linuxgurugamer",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "SpaceTuxLibrary"
+        }
+    ],
+    "download": [
+        "https://github.com/linuxgurugamer/PartSculptor/releases/download/0.0.7.78/PartSculptor-1.12.5-0.0.7.78.zip",
+        "https://spacedock.info/mod/4812/PartSculptor/download/0.0.7.78"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "F1B33FA048BA57C71030A864A997970347114B94",
+        "sha256": "E03166D9E03A20EB81DEA70DE1F873DE72A11B0FCC5E62B01414CE57D339F0EA"
+    },
+    "download_size": 1737505,
+    "identifier": "PartSculptor",
+    "install": [
+        {
+            "filter_regexp": "\\.pdb$",
+            "find": "PartSculptor",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 2726148,
+    "ksp_version_max": "1.12.99",
+    "ksp_version_min": "1.12.0",
+    "license": "CC-BY-NC-SA",
+    "localizations": [
+        "en-us"
+    ],
+    "name": "PartSculptor",
+    "release_date": "2026-12-25T18:48:12.072735Z",
+    "resources": {
+        "bugtracker": "https://github.com/linuxgurugamer/PartSculptor/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232076-112x-",
+        "remote-avc": "https://raw.githubusercontent.com/linuxgurugamer/PartSculptor/refs/heads/master/PartSculptor.version",
+        "repository": "https://github.com/linuxgurugamer/PartSculptor",
+        "spacedock": "https://spacedock.info/mod/4812/PartSculptor",
+        "x_screenshot": "https://spacedock.info/content/linuxgurugamer_179/PartSculptor/PartSculptor-1794248175.png"
+    },
+    "spec_version": "v1.34",
+    "tags": [
+        "config",
+        "plugin"
+    ],
+    "version": "0.0.7.78",
+    "x_generated_by": "netkan"
+}

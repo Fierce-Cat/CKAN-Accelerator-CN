@@ -1,0 +1,50 @@
+{
+    "abstract": "Devices for CommNet connection and for beamed power. [All download links for this mod have been accelerated by KERBCAT.COM]",
+    "author": "JadeOfMaar",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "min_version": "0.7",
+            "name": "SterlingSystemsAgency"
+        }
+    ],
+    "download": "https://hk-github.mirror.kerbcat.cn/github/JadeOfMaar/SterlingSystems/releases/download/0.7/SterlingSystems_Communication_0.7.zip?auth_key=1798387547-57c4fc851c204d64822edc014b84c545-0-841203b3e46d4e3bdaa9970e4a3bac6a&size=2848413&expireAt=1798387547",
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "BF293A6EBF0C27153F5695C90CAD2AE425E87E2F",
+        "sha256": "DC7E5FF54D75678780E676AEFA7CE2DA700AE909ED88341A9732B3F16B20E0DC"
+    },
+    "download_size": 2848413,
+    "identifier": "SterlingSystemsCommunication",
+    "install": [
+        {
+            "find": "Communication",
+            "install_to": "GameData/SterlingSystems"
+        }
+    ],
+    "install_size": 28150704,
+    "ksp_version": "1.12.5",
+    "license": "restricted",
+    "name": "Sterling Communication [PRO-KCMIRROR]",
+    "release_date": "2026-12-24T01:46:05Z",
+    "resources": {
+        "bugtracker": "https://github.com/JadeOfMaar/SterlingSystems/issues",
+        "discussions": "https://github.com/JadeOfMaar/SterlingSystems/discussions",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/219609-*/",
+        "manual": "https://github.com/JadeOfMaar/SterlingSystems/wiki",
+        "remote-avc": "https://raw.githubusercontent.com/JadeOfMaar/SterlingSystems/main/GameData/SterlingSystems/Version/SterlingSystems.version",
+        "repository": "https://github.com/JadeOfMaar/SterlingSystems"
+    },
+    "spec_version": "v1.4",
+    "tags": [
+        "comms",
+        "parts"
+    ],
+    "version": "0.7",
+    "x_generated_by": "netkan"
+}

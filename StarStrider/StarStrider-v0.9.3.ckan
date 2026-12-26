@@ -1,0 +1,93 @@
+{
+    "abstract": "This mod adds multiple parts to make the Star Strider spacecraft, with many part switches to allow for kitbashing too. This mod is heavily inspired by a concept by Maciej Rebisz.",
+    "author": "BobKermanIndustries",
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "Waterfall"
+        },
+        {
+            "name": "AnimatedDecouplers"
+        },
+        {
+            "name": "Benjee10-SharedAssets"
+        },
+        {
+            "name": "CommunityResourcePack"
+        },
+        {
+            "name": "DeployableEngines"
+        },
+        {
+            "name": "SimpleAdjustableFairings"
+        },
+        {
+            "name": "SmokeScreen"
+        },
+        {
+            "name": "StagedAnimation"
+        }
+    ],
+    "download": [
+        "https://github.com/BobKermanIndustries/Star-Strider/releases/download/v0.9.3/StarStriderRelease.zip",
+        "https://spacedock.info/mod/4510/Star%20Strider%20%7C%20Stock-alike%20Crew%20Spacecraft/download/v0.9.3"
+    ],
+    "download_content_type": "application/zip",
+    "download_hash": {
+        "sha1": "E9195863527624133F81B0F70284BE3D648682E4",
+        "sha256": "44F64348008033CD91949A30735727518A5040E93011CECE1ED4EC2A3D63520A"
+    },
+    "download_size": 28314986,
+    "identifier": "StarStrider",
+    "install": [
+        {
+            "find": "GameData/StarStrider",
+            "install_to": "GameData"
+        }
+    ],
+    "install_size": 134202510,
+    "ksp_version": "1.12.5",
+    "license": "CC-BY-NC-SA",
+    "name": "Star Strider | Stock-alike Crew Spacecraft",
+    "recommends": [
+        {
+            "name": "RasterPropMonitor-Core"
+        },
+        {
+            "name": "FreeIva"
+        },
+        {
+            "name": "ASETProps"
+        },
+        {
+            "name": "Reviva"
+        }
+    ],
+    "release_date": "2026-12-25T23:34:08.644023Z",
+    "resources": {
+        "bugtracker": "https://github.com/BobKermanIndustries/Star-Strider/issues",
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/231640-112x-star-strider-new-stock-alike-crew-spacecraft-v090/",
+        "repository": "https://github.com/BobKermanIndustries/Star-Strider",
+        "spacedock": "https://spacedock.info/mod/4510/Star%20Strider%20|%20Stock-alike%20Crew%20Spacecraft",
+        "x_screenshot": "https://spacedock.info/content/BobKermanIndustries_84174/Star_Strider/Star_Strider-1787525523.jpg"
+    },
+    "spec_version": "v1.34",
+    "suggests": [
+        {
+            "name": "Shaddy"
+        }
+    ],
+    "tags": [
+        "crewed",
+        "first-person",
+        "graphics",
+        "parts"
+    ],
+    "version": "v0.9.3",
+    "x_generated_by": "netkan"
+}
